@@ -1,0 +1,20 @@
+- phone page 
+	- Arabic numbers crash the app
+
+
+
+- seeker 
+		- profile page 
+			-stats (show rating and no of completed orders)
+			- edit profile button 
+			- joined time 
+			
+		
+		- quick service 
+			- send req 
+			- show profile of client on accepted offers 
+			- wallet balance 
+
+
+		- setting 
+			

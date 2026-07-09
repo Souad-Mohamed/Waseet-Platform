@@ -1,0 +1,119 @@
+{"count": 1, "data": [{"__v": 0, "_id": "69ef839439d70f8ac5d6b916", "clientID": [Object], "createdAt": "2026-04-28T15:41:08.971Z", "description": "عايز نجار يركب خشب الموبيليا", "jobID": "69ee684e92cede5932d1dc28", "location": [Object], "requestStatus": "pending", "title": "موبليا عايزة تتربط", "updatedAt": "2026-04-28T19:21:05.895Z"}], "success": true}
+ LOG  [{"address": "Al Ibrahimeya Bahary", "customerName": "ola omar", "description": "موبليا عايزة تتربط", "fullDescription": "عايز نجار يركب خشب الموبيليا", "hasMedia": false, "id": "69ef839439d70f8ac5d6b916", "status": "الحالية", "time": "منذ 1 أسبوع"}]
+
+
+
+
+{"__v": 0, "_id": "69f389fb0a8403f1872de893", "accountStatus": "completed", "age": 22, "bio": "Sjsksksksk", "city": "الإسكندرية", "createdAt": "2026-04-30T16:57:31.325Z", "firstName": "Ahmed", "fullName": "Ahmed Hossam", "gender": "male", "id": "69f389fb0a8403f1872de893", "jobs": [{"_id": "69ee684e92cede5932d1dc28", "jobName": "نجار"}], "lastName": "Hossam", "location": {"coordinates": [29.938405347892207, 31.226959858574983], "type": "Point"}, "phone": "+201111111119", "role": "user", "updatedAt": "2026-04-30T16:57:58.838Z", "userType": "jobseeker", "verificationStatus": "pending"}
+
+
+
+
+ LOG  {"count": 1, "data": [{"__v": 0, "_id": "69ef839439d70f8ac5d6b916", "clientID": [Object], "createdAt": "2026-04-28T15:41:08.971Z", "description": "عايز نجار يركب خشب الموبيليا", "jobID": "69ee684e92cede5932d1dc28", "location": [Object], "requestStatus": "pending", "title": "موبليا عايزة تتربط", "updatedAt": "2026-04-28T19:21:05.895Z"}], "success": true}
+ LOG  [{"address": "Al Ibrahimeya Bahary", "customerName": "ola omar", "description": "موبليا عايزة تتربط", "fullDescription": "عايز نجار يركب خشب الموبيليا", "hasMedia": false, "id": "69ef839439d70f8ac5d6b916", "status": "pending", "time": "منذ 1 أسبوع"}]
+
+
+
+
+{"__v": 0, "_id": "69f389fb0a8403f1872de893", "accountStatus": "completed", "age": 22, "bio": "Sjsksksksk", "city": "الإسكندرية", "createdAt": "2026-04-30T16:57:31.325Z", "firstName": "Ahmed", "fullName": "Ahmed Hossam", "gender": "male", "id": "69f389fb0a8403f1872de893", "jobs": [{"_id": "69ee684e92cede5932d1dc28", "jobName": "نجار"}], "lastName": "Hossam", "location": {"coordinates": [29.938405347892207, 31.226959858574983], "type": "Point"}, "phone": "+201111111119", "role": "user", "updatedAt": "2026-04-30T16:57:58.838Z", "userType": "jobseeker", "verificationStatus": "pending"}
+
+
+
+
+
+
+
+ {"offer": {
+		"__v": 0,
+		 "_id": "69ffb50772709034b953597e",
+		 "createdAt": "2026-05-09T22:28:23.924Z",
+		 "description": "Ghhj",
+		 "offerStatus": "underReview",
+		 "price": 50,
+		 "requestID": "69ffb4f672709034b9535977",
+		 "seekerID": "69fe54887fc7723d270c43ad",
+		 "updatedAt": "2026-05-09T22:28:23.924Z"},
+		 "requestId": "69ffb4f672709034b9535977",
+		 "seeker": {"id": "69fe54887fc7723d270c43ad", "name": "Popo Plo"}
+	   }
+
+
+
+{"assignment": {"__v": 0, "_id": "69ffbc4372709034b95359eb", "acceptedAt": "2026-05-09T22:59:15.696Z", "createdAt": "2026-05-09T22:59:15.697Z", "offerID": "69ffb50772709034b953597e", "price": 50, "seekerID": "69fe54887fc7723d270c43ad", "updatedAt": "2026-05-09T22:59:15.697Z"}, "message": "Offer accepted ✅", "success": true}
+
+
+
+
+
+dataa000 {"media": [], 
+"request": {"__v": 0, 
+"_id": "69ffde5672709034b9535bd4", 
+"clientID": "69fe25dfdc37cd1b319fb4ca",
+ "createdAt": "2026-05-10T01:24:38.161Z",
+ "description": "يس", "jobID": "69e8ed11118e8ee3abeab2bc",
+ "location": {"coordinates": [Array], "type": "Point"},
+ "requestStatus": "pending", "title": "تصلي حكهربا", "updatedAt": "2026-05-10T01:24:38.161Z"}}
+
+
+forma [{"address": "Bab al Luq", "customerName": "aa hh", "description": "تصلي حكهربا", "distance": "179.4 كم", "fullDescription": "يس", "hasMedia": false, "id": "69ffe2cd83b6bc1615d8cbb0", "offer": null, "offerId": null, "offerStatus": null, "requestStatus": "pending", "time": "منذ 47 دقيقة"}]
+
+offs {"count": 1,
+ "data": 
+[{"__v": 0,
+ "_id": "69ffec1983b6bc1615d8cbf6",
+ "createdAt": "2026-05-10T02:23:21.769Z",
+ "description": "Fhj",
+ "offerStatus": "accepted",
+ "price": 200,
+ "requestID": [Object],
+ "seekerID": [Object],
+ "updatedAt": "2026-05-10T02:23:33.960Z"}],
+ "success": true}
+
+
+
+
+client data  {
+	"data": {
+	"request": {
+		"__v": 0,
+		 "_id": "6a024677ba1958f60397b7d1",	
+		 "acceptedAt": "2026-05-11T21:13:49.781Z",
+		 "clientID":	[Object], 
+		"createdAt": "2026-05-11T21:13:27.562Z",
+ 		"deleteAt": null,
+ 		"description": "تركيب نجف", 
+		"jobID": 	"69e8ed11118e8ee3abeab2bc",
+		 "location": [Object], 
+		"requestStatus": "inProgress",
+		 "title": "كهربا", 
+		"updatedAt": "2026-05-11T21:13:49.782Z"}},
+	 "success": true}
+
+
+
+client data  {"data": {"request": {"__v": 0, "_id": "6a024677ba1958f60397b7d1", "acceptedAt": "2026-05-11T21:13:49.781Z", "clientID": [Object], "createdAt": "2026-05-11T21:13:27.562Z", "deleteAt": null, "description": "تركيب نجف", "jobID": "69e8ed11118e8ee3abeab2bc", "location": [Object], "requestStatus": "inProgress", "title": "كهربا", "updatedAt": "2026-05-11T21:13:49.782Z"}}, "success": true} {"request": {"__v": 0, "_id": "6a024677ba1958f60397b7d1", "acceptedAt": "2026-05-11T21:13:49.781Z", "clientID": {"_id": "69fe25dfdc37cd1b319fb4ca", "firstName": "aa", "id": "69fe25dfdc37cd1b319fb4ca", "lastName": "hh", "phone": "+201222222200"}, "createdAt": "2026-05-11T21:13:27.562Z", "deleteAt": null, "description": "تركيب نجف", "jobID": "69e8ed11118e8ee3abeab2bc", "location": {"coordinates": [Array], "type": "Point"}, "requestStatus": "inProgress", "title": "كهربا", "updatedAt": "2026-05-11T21:13:49.782Z"}}
+
+
+
+client data  {"__v": 0, "_id": "6a024677ba1958f60397b7d1", "acceptedAt": "2026-05-11T21:13:49.781Z", "clientID": {"_id": "69fe25dfdc37cd1b319fb4ca", "firstName": "aa", "id": "69fe25dfdc37cd1b319fb4ca", "lastName": "hh", "phone": "+201222222200"}, "createdAt": "2026-05-11T21:13:27.562Z", "deleteAt": null, "description": "تركيب نجف", "jobID": "69e8ed11118e8ee3abeab2bc", "location": {"coordinates": [29.93840027826523, 31.226947011656428], "type": "Point"}, "requestStatus": "inProgress", "title": "كهربا", "updatedAt": "2026-05-11T21:13:49.782Z"} {"_id": "69fe25dfdc37cd1b319fb4ca", "firstName": "aa", "id": "69fe25dfdc37cd1b319fb4ca", "lastName": "hh", "phone": "+201222222200"}
+
+
+
+
+parsed    {"__v": 0, "_id": "69fe25dfdc37cd1b319fb4ca", "accountStatus": "pending_profile", "age": 33, "bio": null, "city": "الإسكندرية", "createdAt": "2026-05-08T18:05:19.372Z", "firstName": "aa", "fullName": "aa hh", "gender": "male", "id": "69fe25dfdc37cd1b319fb4ca", "jobs": [], "lastName": "hh", "phone": "+201222222200", "role": "user", "updatedAt": "2026-05-08T18:05:56.878Z", "userType": "client", "verificationStatus": "pending"}
+
+
+
+
+
+
+
+
+
+
+
+
+{"age": 23, "bio": "Kalaoaooaks", "city": "الإسكندرية", "createdAt": "2026-05-08T21:24:24.959Z", "firstName": "Hamo", "gender": "male", "jobs": ["كهربائي"], "lastName": "Plo", "location": {"coordinates": [30.06405457775253, 31.302656503593933], "type": "Point"}, "type": "technical"}
+
+
